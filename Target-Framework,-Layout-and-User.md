@@ -1,4 +1,4 @@
-Framework: Assignment 2 was built with Ninja Framework using an MVC model. We designed assignment 2 to be played on web browsers on laptops/desktops. 
+Framework: We designed assignment 2 to be played on web browsers on laptops/desktops. 
 
 Layout: The web browser may be half-screen or full-screen.
 
