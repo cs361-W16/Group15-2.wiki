@@ -1,4 +1,5 @@
-Card: As a User, I want to be able to choose which deck to play with, so that I feel the game is worth paying for. 
+Card:  
+As a User, I want to be able to choose which deck to play with, so that I feel the game is worth paying for. 
 
 Conversation:  
 
@@ -11,5 +12,5 @@ Conversation:
 4. The game logic (such as remove and move) should work for both decks. 
 
 
-
-Confirmation: 
+Confirmation:  
+The user will be able to choose either the English or Spanish deck at the beginning of the game. After deciding on the deck, the game will begin, and the display will be in accordance with the selection. 
